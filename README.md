@@ -50,7 +50,7 @@ El conjunto de datos utilizado es intencionalmente pequeño para demostrar la ef
 
 ## Ejecución local
 
-**Prerrequisito:** Este proyecto requiere **Python 3.9**.
+**Prerrequisito:** Este proyecto requiere **Python 3.9 o 3.10**.
 
 Para probar la aplicación en tu entorno local:
 
